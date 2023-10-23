@@ -1,7 +1,3 @@
-Welcome to the MEN_GMU-Strategy wiki!
+Getting started with the project : 
 
-Ici la page [[test]]
-
-Voir la page [[another::michel]]
-
-Autre page [[autre|osc]]
+1. Prérequis
