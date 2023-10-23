@@ -1,4 +1,5 @@
-
+<img src="https://github.com/leohuet/MEN_GMU-Strategy/assets/104456230/6d789665-b61e-46fd-a789-cf9beb1ecab9" alt="GMEM" height="50" />
+<img src="https://github.com/leohuet/MEN_GMU-Strategy/assets/104456230/6d789665-b61e-46fd-a789-cf9beb1ecab9" alt="LAI" height="50" />
 ![gmem](https://github.com/leohuet/MEN_GMU-Strategy/assets/104456230/6d789665-b61e-46fd-a789-cf9beb1ecab9)
 ![lai](https://github.com/leohuet/MEN_GMU-Strategy/assets/104456230/95aee53b-e855-4f49-aa5e-258389ac3904)
 
