@@ -1,3 +1,5 @@
+<img src="/leohuet/MEN_GMU-Strategy/Musique-echelle-nano/media/pics/website/gmem.png" alt="Opening window" height="188" />
+<img src="/leohuet/MEN_GMU-Strategy/Musique-echelle-nano/media/pics/website/lai.png" alt="Opening window" height="188" />
 [[/leohuet/MEN_GMU-Strategy/Musique-echelle-nano/media/pics/website/gmem.png|GMEM]]
 [[/leohuet/MEN_GMU-Strategy/Musique-echelle-nano/media/pics/website/lai.png|LAI]]
 
