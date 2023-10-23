@@ -1,6 +1,9 @@
 ## Launch the web interface
 
-In order to launch the web interface, you simply have to click on the "Launch script" button. When you do this for the first time, it will first install the [npm](https://www.npmjs.com) librairies needed for the server to work properly.
+In order to launch the web interface, you simply have to click on the "Launch script" button. When you do this for the first time, it will first install the [npm](https://www.npmjs.com) librairies needed for the server to work properly. To check if everything is alright, you can go to the console tab of the node.script debug tool. A message "Listening on8000" will appear, as well as "x users connected" when a user connects.
+
+<img width="425" alt="nodescript" src="https://github.com/leohuet/MEN_GMU-Strategy/assets/104456230/b109d6b0-0424-4ca5-934f-e39e11c0833d">
+
 
 ## How to get access to it ?
 
