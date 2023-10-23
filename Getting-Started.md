@@ -15,7 +15,6 @@ Download the latest release: [https://github.com/EnvelopSound/EnvelopForLive/rel
 
 Once the project downloaded, unzip it. Then, open the Max project by double clicking on ``./Musique-echelle-nano/Musique-echelle-nano.maxproj``. Once opened, the window should look like this : 
 
-<img src="https://github.com/leohuet/MEN_GMU-Strategy/tree/main/Musique-echelle-nano/media/pics/wiki/opening_window.png" alt="Opening window" height="188">
 <img width="1512" alt="opening_window" src="https://github.com/leohuet/MEN_GMU-Strategy/assets/104456230/1b3ee102-c71d-48cb-a487-85eda6b5e65b">
 
 
@@ -25,4 +24,6 @@ Here, you can select the number of users needed (you can go up to 10 but I recom
 ## Setting up
 
 You now have access to the main control panel. It contains several steps : 
-* The first step is to, if needed, 
+* The first step is to generate the data and the heat maps from your xlsx data files. To that aim, check the "Step 1 : Data processing" panel. You will have to install the dependencies. Then, drag and drop the folder containing the data files to the required zone. Finally, click on "Process files".
+* Once this done, you can start the web interface used to interact with the system.
+* Finally, check your audio settings in the specific panel, with care to the output device.
