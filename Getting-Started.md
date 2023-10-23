@@ -10,3 +10,9 @@ To use the project you need to install several things :
 
 Download the latest release: [https://github.com/EnvelopSound/EnvelopForLive/releases](https://github.com/EnvelopSound/EnvelopForLive/releases)
 
+
+## Opening the project
+
+Once the project downloaded, unzip it. Then, to open the Max project by double clicking on ``./Musique-echelle-nano/Musique-echelle-nano.maxproj``. Once opened, the window should look like this : 
+
+[[/wiki_media/opening_window.png|Opening window]]
