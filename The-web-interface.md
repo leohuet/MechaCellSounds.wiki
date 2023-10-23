@@ -10,3 +10,8 @@ For instance, the full address could be ``192.168.0.2:8000``.
 To know what is the IP address of the computer, you can simply look at the Audio settings panel.
 
 <img width="482" alt="audiosettings" src="https://github.com/leohuet/MEN_GMU-Strategy/assets/104456230/f8827ce6-4500-4e8e-983d-8a0447cf85a8">
+
+
+## How to change the content of the web interface (the number of users, the name of the cells in the menu) ?
+
+The web interface is automatically linked to the number of users you set in the Max patch. For the name of the cells, it is set to the name of the file, so just deactivate the website, change the filename, reactivate, and you're good to go.
