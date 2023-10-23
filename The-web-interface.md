@@ -17,4 +17,4 @@ To know what is the IP address of the computer, you can simply look at the Audio
 
 ## How to change the content of the web interface (the number of users, the name of the cells in the menu) ?
 
-The web interface is automatically linked to the number of users you set in the Max patch. For the name of the cells, it is set to the name of the file, so just deactivate the website, change the filename, reactivate, and you're good to go.
+The number of users showed on the web interface is automatically linked to the number of users you set in the Max patch. For the name of the cells, it is set to the name of the files. If you want to change them, just deactivate the website, change the filename, reactivate, and you're good to go.
