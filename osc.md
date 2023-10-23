@@ -1,1 +1,0 @@
-Yzs l'oscilleras cool
