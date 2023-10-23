@@ -1,0 +1,12 @@
+## Launch the web interface
+
+In order to launch the web interface, you simply have to click on the "Launch script" button. When you do this for the first time, it will first install the [npm](https://www.npmjs.com) librairies needed for the server to work properly.
+
+## How to get access to it ?
+
+Once launched, the website is accessible to any user in your local network (sharing the same wifi as your computer). They just have to open a web browser, go to the address bar and type ``IPaddress:8000``, replacing IPaddress with that of the computer you are hosting the server on. 
+For instance, the full address could be ``192.168.0.2:8000``.
+
+To know what is the IP address of the computer, you can simply look at the Audio settings panel.
+
+<img width="482" alt="audiosettings" src="https://github.com/leohuet/MEN_GMU-Strategy/assets/104456230/f8827ce6-4500-4e8e-983d-8a0447cf85a8">
