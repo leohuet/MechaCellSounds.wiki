@@ -1,1 +1,1 @@
-Musique à l'échelle nanométrique | [[www.gmem.org|GMEM]] | [www.lab.fr|LAI]] | 2023
+Musique à l'échelle nanométrique | [GMEM](www.gmem.org)| [LAI](https://labadhesioninflammation.org) | 2023
