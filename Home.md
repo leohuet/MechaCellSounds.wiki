@@ -2,10 +2,10 @@
 <img src="https://github.com/leohuet/MEN_GMU-Strategy/assets/104456230/95aee53b-e855-4f49-aa5e-258389ac3904" alt="LAI" height="100" />
 
 
-Envelop for Live (E4L) is an open-source audio production framework for spatial audio composition and performance. Envelop for Live operates within the music production environment of Ableton Live 11 and Max for Live. Envelop for Live is designed to be a highly modular, flexible platform for artists to compose and perform spatial audio, and for developers to create new kinds of audio effects for the Ambisonics domain.
+Musique à l'échelle nanométrique is a sonification project made by Léo Huet, during an internship at the GMEM, Experimental Music Group of Marseille, and the LAI, Adhesion & Inflammation Laboratory. Its goals are to make the results and research methodologies of the LAI audible to the public, whose work makes it possible to measure certain qualities of cellular bodies at the nanoscale (rigidity, viscosity or elasticity). This sensitive approach between creation and transmission makes it possible to renew our scientific understanding, in particular with regard to the scale games at the cellular level, the latter being difficult to conceive because they are inaccessible to our human senses.
+
 
 ## Getting Started ##
 
-E4L makes use of the advanced routing capabilities in [Live 11](https://www.ableton.com/en/live/) and [Max for Live](https://www.ableton.com/en/live/max-for-live/). Before continuing, make sure that you have installed both of these packages.
-
 * [[Getting Started]] - quick guide to basic installation and usage
+* [[The web interface]] - all you need to know about the web interface and how to have access to it.
