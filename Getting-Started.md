@@ -15,4 +15,4 @@ Download the latest release: [https://github.com/EnvelopSound/EnvelopForLive/rel
 
 Once the project downloaded, unzip it. Then, to open the Max project by double clicking on ``./Musique-echelle-nano/Musique-echelle-nano.maxproj``. Once opened, the window should look like this : 
 
-<img src="/Musique-echelle-nano/media/pics/wiki/opening_window.png" alt="Opening window" height="188" />
+<img src="/leohuet/MEN_GMU-Strategy/Musique-echelle-nano/media/pics/wiki/opening_window.png" alt="Opening window" height="188" />
