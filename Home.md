@@ -8,6 +8,7 @@ Musique à l'échelle nanométrique is a sonification project made by Léo Huet,
 ## Getting Started ##
 
 * [[Getting Started]] - quick guide to basic installation and usage.
+* [[Hardware setup]] - how to setup the hardware (router, headphones, ...).
 * [[The web interface]] - all you need to know about the web interface and how to have access to it.
 
 
