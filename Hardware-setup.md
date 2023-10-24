@@ -1,0 +1,1 @@
+The minimal audio hardware needed to be able to setup the project is just headphones connected to your computer. Then, do not forget to select the headphones output in the [[Audio settings]] panel.
