@@ -2,7 +2,7 @@
 
 In order to launch the web interface, you simply have to click on the "Launch script" button. When you do this for the first time, it will first install the [npm](https://www.npmjs.com) librairies needed for the server to work properly. To check if everything is alright, you can go to the console tab of the node.script debug tool. A message "Listening on8000" will appear, as well as "x users connected" when a user connects.
 
-<img width="425" alt="nodescript" src="https://github.com/leohuet/MEN_GMU-Strategy/assets/104456230/b109d6b0-0424-4ca5-934f-e39e11c0833d">
+<img width="425" alt="nodescript" src="https://github.com/leohuet/MechaCellSounds/blob/main/Musique-echelle-nano/media/pics/wiki/nodescript.png">
 
 
 ## How to get access to it ?
@@ -12,7 +12,7 @@ For instance, the full address could be ``192.168.0.2:8000``.
 
 To know what is the IP address of the computer, you can simply look at the Audio settings panel.
 
-<img width="482" alt="audiosettings" src="https://github.com/leohuet/MEN_GMU-Strategy/assets/104456230/f8827ce6-4500-4e8e-983d-8a0447cf85a8">
+<img width="482" alt="audiosettings" src="https://github.com/leohuet/MechaCellSounds/blob/main/Musique-echelle-nano/media/pics/wiki/audiosettings.png">
 
 
 ## How to change the content of the web interface (the number of users, the name of the cells in the menu) ?
