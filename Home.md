@@ -1,5 +1,5 @@
-<img style="padding-right: 20px;" src="https://github.com/leohuet/MEN_GMU-Strategy/assets/104456230/6d789665-b61e-46fd-a789-cf9beb1ecab9" alt="GMEM" height="100" />
-<img src="https://github.com/leohuet/MEN_GMU-Strategy/assets/104456230/95aee53b-e855-4f49-aa5e-258389ac3904" alt="LAI" height="100" />
+<img style="padding-right: 20px;" src="https://github.com/leohuet/MechaCellSounds/assets/104456230/6d789665-b61e-46fd-a789-cf9beb1ecab9" alt="GMEM" height="100" />
+<img src="https://github.com/leohuet/MechaCellSounds/assets/104456230/95aee53b-e855-4f49-aa5e-258389ac3904" alt="LAI" height="100" />
 
 
 Musique à l'échelle nanométrique is a sonification project made by Léo Huet, during an internship at the GMEM, Experimental Music Group of Marseille, and the LAI, Adhesion & Inflammation Laboratory. Its goals are to make the results and research methodologies of the LAI audible to the public, whose work makes it possible to measure certain qualities of cellular bodies at the nanoscale (rigidity, viscosity or elasticity). This sensitive approach between creation and transmission makes it possible to renew our scientific understanding, in particular with regard to the scale games at the cellular level, the latter being difficult to conceive because they are inaccessible to our human senses.
