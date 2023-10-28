@@ -2,7 +2,7 @@ In order to generate the csv files and heat maps from your xslx files, you need 
 The xlsx files I worked with are Atomic Force Microscopy mapping files, in which each line represent a measure at a xy coordinates. In this files, I retrieve 3 types of data : "Zc", "E0Tn" and "betaTn". Make sure you have the data corresponding to the Ting model (Tn) in your files. If not, just open the python file, and NOOOOOO. 
 As I said, each line represent an xy coordinate. To simplify the work afterwards, I rearrange the data into arrays. To be sure your files will work with the system, they have to follow this rule : 
 
-![mapping_guide](https://github.com/leohuet/MechaCellSounds/blob/main/Musique-echelle-nano/media/pics/wiki/mapping_guide.png)
+<img src="https://github.com/leohuet/MechaCellSounds/blob/main/Musique-echelle-nano/media/pics/wiki/mapping_guide.png" alt="mapping" height="400" />
 
 Each number corresponding to the number of the line in the xlsx file.
 
