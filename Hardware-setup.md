@@ -6,12 +6,12 @@ If you want to setup several users, you will have to use a sound card with the r
 
 With a Behringer HA8000 : 
 
-![AUDIOSETUP1](https://github.com/leohuet/MEN_GMU-Strategy/assets/104456230/8a510b76-1c96-4efa-9bfb-b2820588e312)
+![AUDIOSETUP1](https://github.com/leohuet/MechaCellSounds/blob/main/Musique-echelle-nano/media/pics/wiki/AUDIOSETUP1.png)
 
 
 With 2 Behringer HA400 : 
 
-![AUDIOSETUP2](https://github.com/leohuet/MEN_GMU-Strategy/assets/104456230/3eda6175-ac88-4528-b699-8d64a49cb8d5)
+![AUDIOSETUP2](https://github.com/leohuet/MechaCellSounds/blob/main/Musique-echelle-nano/media/pics/wiki/AUDIOSETUP2.png)
 
 
 
