@@ -1,5 +1,4 @@
-<img style="padding-right: 20px;" src="
-![](https://github.com/leohuet/MechaCellSounds/blob/main/Musique-echelle-nano/media/pics/wiki/1_GMEM_Logo_Avec_Baseline_Noir_RVB_1000px.png)" alt="GMEM" height="100" />
+<img style="padding-right: 20px;" src="https://github.com/leohuet/MechaCellSounds/blob/main/Musique-echelle-nano/media/pics/wiki/1_GMEM_Logo_Avec_Baseline_Noir_RVB_1000px.png" alt="GMEM" height="100" />
 <img src="https://github.com/leohuet/MechaCellSounds/assets/104456230/4b3c9fa5-fd10-4f90-9873-daaf71890246" alt="LAI" height="100" />
 
 
