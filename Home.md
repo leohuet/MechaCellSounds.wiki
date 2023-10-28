@@ -19,4 +19,4 @@ Musique à l'échelle nanométrique is a sonification project made by Léo Huet,
 
 ## About ##
 
-More informations about LAI and GMEM [[About | here]]
+More informations about LAI and GMEM on the [[About]] page.
