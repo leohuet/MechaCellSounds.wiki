@@ -16,3 +16,7 @@ Musique à l'échelle nanométrique is a sonification project made by Léo Huet,
 
 * [[Audio settings]] - more informations about the audio settings panel.
 * [[Generate new data]] - more details about how to process your data.
+
+## About ##
+
+More informations about LAI and GMEM [[About | here]]
