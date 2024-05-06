@@ -14,6 +14,8 @@ To know what is the IP address of the computer, you can simply look at the Audio
 
 <img width="482" alt="audiosettings" src="https://github.com/leohuet/MechaCellSounds/blob/main/Musique-echelle-nano/media/pics/wiki/audiosettings.png">
 
+Once on the interface, you can select the listening post you are on. If you are using the interface on a computer, you can go to ``IPaddress:8000/computer``.
+
 
 ## How to change the content of the web interface (the number of users, the name of the cells in the menu) ?
 
